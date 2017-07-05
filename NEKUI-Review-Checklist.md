@@ -8,7 +8,7 @@ Notify：2000
 ToolTip: 2000
 PopConfirm: 2000
 
-非最外层的绝对定位尽量使用100以下的值；如select、dropdown等
+非最外层的绝对定位尽量使用100以下的值；如kl-select、dropdown等
 ```
 
 #### 1.2 命名规范
@@ -19,5 +19,5 @@ PopConfirm: 2000
 
 
 ### 2. 组件依赖
-是否修改了被依赖的组件，如kl-check被multi.select依赖, 需要检查是否影响multi.select
+是否修改了被依赖的组件，如kl-check被kl-multi-select依赖, 需要检查是否影响kl-multi-select
 
