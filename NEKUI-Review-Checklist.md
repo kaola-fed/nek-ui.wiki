@@ -4,8 +4,8 @@
 在body级别的绝对定位元素，zIndex需要符合以下规范：
 Modal的Mask：1000
 KLModal： 1001
-Notify：2000
 KLImagePreview：1500
+Notify：2000
 ToolTip: 2000
 PopConfirm: 2000
 
