@@ -5,6 +5,7 @@
 Modal的Mask：1000
 KLModal： 1001
 Notify：2000
+KLImagePreview：1500
 ToolTip: 2000
 PopConfirm: 2000
 
