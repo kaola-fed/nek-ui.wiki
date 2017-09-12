@@ -10,6 +10,7 @@ ToolTip: 2000
 PopConfirm: 2000
 
 非最外层的绝对定位尽量使用100以下的值；如kl-select、dropdown等
+继承 Dropdown 的组件(KlSelect, KlMultiSelect, KlDatePicker, KlPager) zIndex 为 10
 ```
 
 #### 1.2 命名规范
